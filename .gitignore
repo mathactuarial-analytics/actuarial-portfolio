@@ -1,0 +1,19 @@
+# Raw datasets
+data/
+Actuarial Portfolio/data/
+
+# R temporary and workspace files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Private credentials
+.Renviron
+.httr-oauth
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+Thumbs.db
